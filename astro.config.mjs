@@ -6,6 +6,8 @@ import { defineConfig, fontProviders } from 'astro/config';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://kallin.github.io',
+	// Preserve the spacing between inline elements in the existing posts and demos.
+	compressHTML: true,
 	integrations: [mdx(), sitemap()],
 	fonts: [
 		{
